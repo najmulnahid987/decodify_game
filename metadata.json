@@ -1,0 +1,6 @@
+{
+  "name": "Decodify Starter",
+  "description": "Decodify: a playable, hackable 2D platformer starter kit for the Decode December Online Preliminary Hackathon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
